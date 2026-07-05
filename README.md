@@ -9,6 +9,8 @@ Unofficial Node.js & TypeScript SDK for the [Shiprocket](https://www.shiprocket.
 
 > This is a community-maintained SDK and is not affiliated with or endorsed by Shiprocket.
 
+> **Using an AI coding agent?** See [LLMS.md](./LLMS.md) for a dense, copy-paste-accurate reference of every method and payload shape — point your agent at it instead of letting it guess.
+
 ## Install
 
 ```sh

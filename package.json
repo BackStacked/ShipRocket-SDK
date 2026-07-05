@@ -1,6 +1,6 @@
 {
   "name": "shiprocket-node",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Unofficial Node.js & TypeScript SDK for the Shiprocket API - orders, shipments, tracking, NDR, returns, international shipping and more.",
   "keywords": [
     "shiprocket",
@@ -31,7 +31,8 @@
     "./package.json": "./package.json"
   },
   "files": [
-    "dist"
+    "dist",
+    "LLMS.md"
   ],
   "engines": {
     "node": ">=18"
